@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  background: url("images/bg.png") center/cover no-repeat fixed;
+  padding: 20px;
+  width: 100%;
+}
+h1 {
+  color: wheat;
+  text-align: center;
+  font-size: 2.7em;
+}
+ul {
+  list-style: none;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+ul li a {
+  font-size: 25px;
+  color: wheat;
+  text-decoration: none;
+  font-weight: bold;
+}
+ul li a:hover {
+  background-color: #a0522d;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: underline;
+}
+p {
+  color: white;
+  text-align: justify;
+  line-height: 25px;
+  font-size: 1.2em;
+}
+h2 {
+  background: #a0522d;
+  text-align: center;
+  color: white;
+  padding: 10px 20px;
+}
+.about__section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px 0;
+}
+span {
+    background-color: #a0522d;
+    border-radius: 10px;
+}
+table {
+   
+    width: 90%; 
+    margin: 0 auto;
+    text-align: left;
+    color: white;
+    font-size: 20px;
+    line-height: 24px;
+}
+th {
+    background-color: #352311;
+    padding: 20px;
+    border: 1px solid #ddd;
+    font-size: 1.2em;
+}
+table tr:nth-child(even) {
+background-color: #a0522d;
+}
+table tr:nth-child(odd) {
+background-color: #c87e5b;
+}
+img {
+    width: 80px;
+}
